@@ -71,6 +71,15 @@ pipeline_medallion_architecture/
 │   └── gold
 │   └── landing_zone
 │   └── silver
+├── jupyter_notebooks/ 
+│   └── l1_olist_ingestion_bronze.ipynb
+│   └── l2_clean_data_silver.ipynb
+│   └── l3_dim_customers.ipynb
+│   └── l3_dim_products.ipynb
+│   └── l3_dim_products.ipynb
+│   └── l3_dim_sellers.ipynb
+│   └── l3_fact_sales.ipynb
+│   └── view_queries.ipynb
 ├── scripts/                    
 │   ├── l1_olist_all_ingestions_bronze.py
 │   ├── l2_clean_customers.py
@@ -89,11 +98,9 @@ pipeline_medallion_architecture/
 │   └── l4_export_to_postgres.py
 ├── .gitignore   
 ├── airflow-webserver.pid
-├── airflow.cfg   
 ├── docker-compose.yaml           
 ├── Dockerfile                  
-└── README.md      
-└── webserver_config.py         
+└── README.md         
 ```
 
 ### 🔍 Verificando os Resultados
