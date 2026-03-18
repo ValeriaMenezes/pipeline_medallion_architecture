@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# --- Airflow ---
+# Ignorar logs e arquivos de controle local
+logs/
+plugins/
+standalone_admin_password.txt
+airflow.cfg
+airflow.db
+webserver_config.py
+
+# --- Docker ---
+# Ignorar arquivos de estado do Docker
+.docker/
+# Se você usa arquivos .env para senhas do Docker
+.env.docker
+
+# --- Data Lake & Banco de Dados 
+datalake/
+postgres_data/
+*.db
+*.sqlite
+
+# --- IDEs & Sistema ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Spark & Delta Lake ---
+# Arquivos temporários de check-point do Spark
+.metadata/
+_spark_metadata/
+.ipynb_checkpoints/
